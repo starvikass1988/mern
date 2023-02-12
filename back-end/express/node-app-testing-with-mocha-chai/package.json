@@ -4,7 +4,7 @@
   "description": "Testing a Node-Express app with Mocha and Chai. A bookstore API",
   "main": "index.js",
   "scripts": {
-    "start": "SET NODE_ENV=dev && node server.js",
+    "start": "node init && SET NODE_ENV=dev && node server.js",
     "test": "mocha --timeout 10000"
   },
   "author": "Akash Das",
